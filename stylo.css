@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+body {
+  margin: 0;
+  background-color: #7a8ed0; /* fondo azul lavanda */
+  font-family: 'Pacifico', cursive;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Contenedor principal */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  z-index: 2;
+  position: relative;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.photo-container {
+  width: 230px;
+  height: 260px;
+  margin: 0 auto 15px;
+  border: 4px solid #bff5f0;
+  border-radius: 60% / 60%;
+  overflow: hidden;
+}
+
+.photo-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.subtitle {
+  font-size: 1.8rem;
+}
+
+/* 🌿 Imágenes decorativas (hojas) */
+.decor-top,
+.decor-bottom {
+  position: fixed;
+  width: 150px;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+  filter: brightness(1.15) contrast(1.1); /* resalta el color sin opacidad */
+}
+
+/* Superior: tallo arriba, hojas hacia abajo */
+.decor-top {
+  top: -20px;         /* tallo “pegado” al borde */
+  left: 10px;         /* ligeramente al costado */
+  transform: rotate(180deg); /* voltea para que las hojas apunten hacia abajo */
+}
+
+/* Inferior: tallo abajo, hojas hacia arriba */
+.decor-bottom {
+  bottom: -20px;
+  right: 10px;
+  transform: none; /* hojas hacia arriba */
+}
+
+/* 📱 Responsive móvil */
+@media (max-width: 480px) {
+}
+/*aqui si es qe no funciona le pongo debajo de media */
+.title {
+    font-size: 1.5rem;
+  }
+  .photo-container {
+    width: 190px;
+    height: 220px;
+  }
+  .subtitle {
+    font-size: 1.3rem;
+  }
+  .decor-top,
+  .decor-bottom {
+    width: 100px; /* más pequeñas en pantallas chicas */
+    
+  }
+  .decor-top,
+.decor-bottom {
+  position: fixed;
+  width: 97px;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+  /* 💠 Color blanco azulado y brillo */
+  filter: brightness(0) invert(1) sepia(20%) saturate(400%) hue-rotate(170deg) brightness(1.8);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* 💖 Lluvia de corazones */
+.corazon {
+  position: fixed;
+  top: -10%;
+  color: #ff6fa9;
+  font-size: 18px;
+  opacity: 0.8;
+  pointer-events: none;
+  animation: caer-corazon linear infinite;
+  z-index: 9999;
+}
+
+@keyframes caer-corazon {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+
+
